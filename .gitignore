@@ -1,0 +1,15 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+
+# Custom stuff
+config.json
+
+
+.venv/
+.env

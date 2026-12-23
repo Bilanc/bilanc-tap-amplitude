@@ -1,0 +1,5 @@
+{
+  "api_key": "amplitude-management-api-key",
+  "start_date": "2026-01-01T00:00:00Z",
+  "base_url": "https://experiment.amplitude.com"
+}
