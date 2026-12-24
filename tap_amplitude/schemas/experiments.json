@@ -104,6 +104,12 @@
         "null"
       ]
     },
+    "links": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
     "rollout_percentage": {
       "type": [
         "number",

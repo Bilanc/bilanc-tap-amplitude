@@ -11,7 +11,7 @@ A [Singer](https://www.singer.io/) tap for extracting experiments and feature fl
 
 The API has no updated-since filter, so every run pulls everything, archived items included, and saves no bookmark. An experiment deleted in Amplitude stops being returned; the tap does not report the deletion.
 
-Columns are the API's fields in snake case. `variants`, `deployments` and `tags` are JSON strings, and a field the API leaves out is null. `deployments` holds deployment ids only, never deployment keys.
+Columns are the API's fields in snake case. `variants`, `deployments`, `tags` and `links` are JSON strings, and a field the API leaves out is null. `links` is on experiments only: what people attached to the experiment, such as its ticket, pull request or spec. `deployments` holds deployment ids only, never deployment keys.
 
 ## Configuration
 
